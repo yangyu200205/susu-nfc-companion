@@ -1,0 +1,15 @@
+{
+  "name": "susu-nfc-companion",
+  "version": "1.0.0",
+  "description": "玉镜白酥酥 NFC + AI 情感陪伴小屋",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.1.1"
+  }
+}
